@@ -1,8 +1,6 @@
 import 'dotenv/config';
 import { DataSource, DataSourceOptions } from 'typeorm';
 
-// Data source khusus untuk TypeORM CLI (migration:generate/run/revert).
-// Terpisah dari database.module.ts karena CLI berjalan di luar Nest DI container.
 const dataSourceOptions: DataSourceOptions = {
   type: 'postgres',
   host: process.env.DB_HOST,
